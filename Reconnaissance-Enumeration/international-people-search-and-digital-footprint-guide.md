@@ -1,7 +1,5 @@
 # International People Search and Public Records Guide
 
-**Updated 3 November 2026**
-
 Use this guide to find published profiles, contact details and records, and verify whether they refer to the same person. For checks on your own accounts, breached data and removals, use [Personal Digital Footprint and Exposure Audit](https://chatgpt.com/library?file_id=libfile_b5570a122a08819197e913c9f3677c97&account_id=personal).
 
 ## Contents

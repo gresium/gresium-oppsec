@@ -4,7 +4,7 @@ A categorized reference of block explorers, on-chain intelligence, forensics, tr
 
 **Legend:** `Free` · `Freemium` (free tier + paid) · `Paid` (enterprise/sales-led) · `OSS` (open source, self-run)
 
-> Status checked November 2026. This space moves fast — tools get acquired, rebranded, or shut down. See [Defunct / Unmaintained](#13-defunct--unmaintained) before relying on older guides.
+> This space moves fast — tools get acquired, rebranded, or shut down. See [Defunct / Unmaintained](#13-defunct--unmaintained) before relying on older guides.
 
 ---
 

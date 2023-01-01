@@ -395,8 +395,7 @@ Logs can be incomplete, volatile or altered by root-level attackers. A single un
 ---
 
 **Author**  
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer | AI & Machine Learning Specialist  
-GitHub: [github.com/gresium](https://github.com/gresium)
+Developed by Gresa Hisa — AI & Cybersecurity Engineer | AI & Machine Learning Specialist
 
 **License note:** Documentation here is original explanatory material; third-party projects retain their own licenses. Check upstream version-specific manuals before production changes.
 
@@ -1014,8 +1013,7 @@ Review date:
 ---
 
 **Author**  
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer | AI & Machine Learning Specialist  
-GitHub: https://github.com/gresium
+Developed by Gresa Hisa — AI & Cybersecurity Engineer | AI & Machine Learning Specialist
 
 ---
 
@@ -1437,7 +1435,6 @@ Use this as a repository issue template or periodic self-audit.
 - [Fedora security guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
 
 **Maintenance:** Commands must be tested against the named distro release; not every Linux desktop exposes every command, security feature or service. Prefer official vendor documentation over decade-old hardening gists or one-size-fits-all sysctl collections.
-
 
 ---
 
@@ -1929,5 +1926,4 @@ Resolve root causes and test a reversible fix; record changes. Security controls
 **Maintenance rule:** Re-check installer hashes, key fingerprints, package names, signing keys, repository layout, distro releases, and command syntax immediately before operational use. A command that was correct on one release or virtualized environment may be harmful or nonfunctional on another.
 
 **Author**  
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer | AI & Machine Learning Specialist  
-GitHub: https://github.com/gresium
+Developed by Gresa Hisa — AI & Cybersecurity Engineer | AI & Machine Learning Specialist

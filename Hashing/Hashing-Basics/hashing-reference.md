@@ -1,6 +1,5 @@
 # HASHING — COMPLETE REFERENCE
 
-**Version:** November 2026 (detailed edition)
 **Scope:** Every major type of hashing: how the algorithms work inside, their security levels, **collision status for every algorithm**, salted vs unsalted vs peppered password hashing in depth, keyed hashes, key derivation, non-cryptographic and specialised hashes, and where hashing is used in everyday systems.
 
 ---

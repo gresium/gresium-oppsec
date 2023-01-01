@@ -1,6 +1,6 @@
 # Android4: 1 — Exposed ADB to Root
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Box and Download
 

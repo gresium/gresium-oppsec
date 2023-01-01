@@ -3,8 +3,7 @@
 **Practical engineering reference | Apple silicon and Intel MacBooks | 4 November 2026**  
 **Scope:** Personal Macs, research laptops, developer workstations and authorized security testing environments. Production macOS fleet management, MDM deployment and enterprise server operations are intentionally separate.  
 **Audience:** Advanced desktop users, defenders, security researchers and authorized penetration testers.  
-**Author:** Gresa Hisa (@gresium)  
-**GitHub:** https://github.com/gresium
+Author: Gresa Hisa
 
 > **Operational rule:** Protect your data and establish a tested recovery route before changing disk encryption, firmware security, boot security, login credentials or network rules. Command blocks are marked **Inspect** (read-only) or **Change** (modifies state). Commands may require a Mac model, OS release, SIP state or administrator privileges. A command returning an error is not proof of a vulnerable device. Never publish serial numbers, account names, recovery keys, usernames or client evidence in a GitHub repository.
 
@@ -500,8 +499,7 @@ On Apple silicon and T2 Macs, Apple's supported **Erase All Content and Settings
 ---
 
 **Author**  
-Developed by Gresa Hisa (@gresium)  
-GitHub: https://github.com/gresium
+Developed by Gresa Hisa
 
 ---
 

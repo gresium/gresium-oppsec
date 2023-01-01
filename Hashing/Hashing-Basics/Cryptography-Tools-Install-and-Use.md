@@ -1,6 +1,6 @@
 # Cryptography Tools: Install & Use (Secure Only)
 
-As of 5 Nov 2026 · Gresa Hisa
+Author: Gresa Hisa
 
 ## Overview
 

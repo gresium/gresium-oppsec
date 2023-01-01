@@ -1,6 +1,5 @@
 # MEMECOIN SCAMS — DETAILED REFERENCE
 
-**Version:** November 2026
 **Scope:** How memecoin scams work, what they look like on-chain, and how to check before you buy. Written for recognising and avoiding them.
 
 Companion documents: **crypto-technical-scams.md**, **crypto-social-engineering-scams.md**, **crypto-self-custody-and-privacy.md**.
@@ -37,7 +36,7 @@ Companion documents: **crypto-technical-scams.md**, **crypto-social-engineering-
 
 - **Most launches are fraudulent.** A Solidus Labs report (May 2025) linked **98.6%** of tokens launched on pump.fun to rug pulls or pump-and-dumps. Of over **7 million** tokens launched there, only about **97,000** kept at least USD 1,000 in liquidity. On Raydium, **93% of 388,000** liquidity pools showed rug-pull characteristics ([ForkLog](https://forklog.com/en/report-98-of-pump-funs-memecoins-deemed-scams/)).
 - **US securities protection doesn't apply.** In February 2025, SEC staff said memecoins generally aren't securities, so securities-law protections such as disclosure rules don't apply. Fraud remains illegal under other laws.
-- **Political tokens.** In February 2025, Argentina's president promoted the **LIBRA** token. It spiked, then collapsed within hours. Insiders profited, thousands of buyers lost. As of March 2026, investigators were examining an alleged USD 5 million arrangement tied to the promotion, which is alleged, not proven ([MercoPress](https://en.mercopress.com/2026/03/16/argentine-court-probe-finds-alleged-us-5-million-deal-tied-to-milei-s-promotion-of-libra)).
+- **Political tokens.** In February 2025, Argentina's president promoted the **LIBRA** token. It spiked, then collapsed within hours. Insiders profited, thousands of buyers lost., investigators were examining an alleged USD 5 million arrangement tied to the promotion, which is alleged, not proven ([MercoPress](https://en.mercopress.com/2026/03/16/argentine-court-probe-finds-alleged-us-5-million-deal-tied-to-milei-s-promotion-of-libra)).
 - **Bundled sniping is the 2026 pattern.** In May 2026, Bubblemaps flagged the MYSTERY token: **90 fresh wallets funded from one source bought 90% of supply at launch**. The price fell about 75% from its peak ([Cointelegraph](https://cointelegraph.com/news/bubblemaps-flags-mystery-over-90-wallet-launch-sniping-cluster?rand=6792)).
 
 ---

@@ -1,6 +1,5 @@
 # ENCRYPTION — COMPLETE REFERENCE
 
-**Version:** November 2026
 **Scope:** How encryption works, every major type, the algorithms and their status, the modes, protocols and systems that use them, the attacks, and how to choose. Companion to **hashing-reference.md**.
 
 ---

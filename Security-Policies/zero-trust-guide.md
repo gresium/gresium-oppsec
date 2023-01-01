@@ -1,6 +1,6 @@
 # Zero Trust: Framework Guide
 
-*As of 4 November 2026*
+**
 
 This guide explains what Zero Trust is, the frameworks that define it, and how to implement it step by step. It is the "why and how" companion to the [Zero Trust Security Policy](../policies/zero-trust-policy.md), which states what an organisation *must* do.
 

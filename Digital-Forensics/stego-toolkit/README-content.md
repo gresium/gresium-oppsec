@@ -93,9 +93,6 @@ Combining steganography with forensic techniques reveals covert channels
 └── README.md
 
 # Author
-Developed by Gresa Hisa (@gresium)
+Developed by Gresa Hisa
 AI & Cybersecurity Engineer 
-GitHub: https://github.com/gresium
-
-
 

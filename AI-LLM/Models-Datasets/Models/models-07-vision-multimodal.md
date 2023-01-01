@@ -1,6 +1,6 @@
 # Models 07 — Vision and Multimodal Models
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For "chat about an image or document", most new general LLMs (Qwen3.5/3.6, Gemma 4, Mistral Small 4) are already multimodal. For classic vision tasks, use RF-DETR for real-time detection (Apache-2.0), SAM 3 for text-prompted segmentation, and DINOv3 or SigLIP 2 as a backbone. Watch licenses: YOLO is AGPL-3.0, and SAM 3 / DINOv3 use custom Meta terms.
 

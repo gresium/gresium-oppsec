@@ -4,7 +4,7 @@ An in-depth reference for Open Source Intelligence: methodology, OPSEC, tools by
 
 **Legend:** `Free` · `Freemium` (free tier + paid) · `Paid` · `OSS` (open source, self-run) · `Restricted` (application / vetted access)
 
-> Status checked November 2026. OSINT tooling dies fast (platform API changes, legal pressure). Read [§0](#0-what-changed-2024-2026) and [§21](#21-defunct--changed) before trusting older guides.
+> OSINT tooling dies fast (platform API changes, legal pressure). Read [§0](#0-what-changed-2024-2026) and [§21](#21-defunct--changed) before trusting older guides.
 
 ---
 

@@ -1,6 +1,6 @@
 # Reverse TCP Payload Preparation and Detection Lab
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Overview
 

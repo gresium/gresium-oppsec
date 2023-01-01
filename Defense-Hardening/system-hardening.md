@@ -4,7 +4,7 @@ An in-depth reference for hardening endpoints, servers, identity, network, web, 
 
 **Legend:** `Free` · `Freemium` (free tier + paid) · `Paid` · `OSS` (open source, self-run) · `Built-in` (ships with the OS)
 
-> Status checked November 2026.  **Hardening breaks things.** Always snapshot/back up first, test in staging, keep an out-of-band/console session open, and roll out in audit mode before enforce mode.
+> **Hardening breaks things.** Always snapshot/back up first, test in staging, keep an out-of-band/console session open, and roll out in audit mode before enforce mode.
 
 ---
 

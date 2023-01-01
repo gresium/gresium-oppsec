@@ -27,7 +27,6 @@ This README includes:
 - Full write-up  
 - Everything required for Simplilearn submission  
 
-
 # 3. Tools & Environment
 
 - **Kali Linux**
@@ -140,6 +139,5 @@ Attack Conclusion:
 This was a large-scale SSH brute-force attack aimed at gaining privileged access.
 
 # Author
-Gresa Hisa (@gresium)
+Author: Gresa Hisa
 AI & Cybersecurity Engineer
-GitHub: https://github.com/gresium

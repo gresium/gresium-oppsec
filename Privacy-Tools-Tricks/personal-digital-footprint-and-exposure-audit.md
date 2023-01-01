@@ -1,7 +1,5 @@
 # Personal Digital Footprint and Exposure Audit
 
-**Updated 3 November 2026**
-
 Use this guide to check your own names, emails, phone numbers, usernames, photos and accounts. It also covers breaches, suspicious sign-ins, data exports, personal criminal-record certificates and removal requests. For published records and general search methods, see [International People Search and Public Records Guide](https://chatgpt.com/library?file_id=libfile_2056321edcdc81918e294fe822312a5a&account_id=personal).
 
 ## Contents

@@ -1,6 +1,6 @@
 # Models 02 — General Open-Weight LLMs (Chat, Reasoning, Agents)
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 The strongest open-weight models right now are Kimi K3, DeepSeek V4 / V4.1, GLM-5.x, Qwen3.x and MiniMax M3, but they need multi-GPU servers. For one GPU or a laptop, the practical picks are Qwen3.6 / 3.8 27B, Gemma 4 and gpt-oss. Most current models have a "thinking" (reasoning) mode you can switch on or off.
 

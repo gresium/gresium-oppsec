@@ -1,6 +1,6 @@
 # Windows Network and SMB Enumeration Lab
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Overview
 

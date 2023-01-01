@@ -1,6 +1,6 @@
 # Resources for Datasets
 
-Medium to large datasets for ML and LLM building. As of 4 Nov 2026.
+Medium to large datasets for ML and LLM building.
 
 ## How to use this list
 

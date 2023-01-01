@@ -1,6 +1,6 @@
 # Resources for Models
 
-Where to get open models for ML and LLM building, and which ones are worth using, one file per category. As of 4 Nov 2026. Companion to "Resources for Datasets".
+Where to get open models for ML and LLM building, and which ones are worth using, one file per category. Companion to "Resources for Datasets".
 
 | File | Category | Start with |
 | --- | --- | --- |

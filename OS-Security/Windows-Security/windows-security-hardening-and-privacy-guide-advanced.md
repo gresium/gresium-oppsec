@@ -1,10 +1,8 @@
 # Windows Security, Privacy & Domain Hardening — Comprehensive Field Guide
 
 **Scope:** Windows 11 desktops, laptops, personal security engineering and authorized assessment workstations. Domain/enterprise references remain contextual; production server administration belongs in a separate guide.  
-**Updated:** 4 November 2026  
 **Audience:** defenders, administrators, security engineers, and authorized penetration testers.  
-**Author:** Gresa Hisa (@gresium)  
-**GitHub:** https://github.com/gresium
+Author: Gresa Hisa
 
 > **Operational rule:** Establish an evidence-backed baseline before changing settings. Features vary by Windows edition, build, device hardware, licensing, and management policy. Domain policies can override local preferences. Test high-impact changes on a pilot group and have a documented rollback and recovery procedure.
 
@@ -784,7 +782,6 @@ gpresult /r
 
 **How to use this document:** Treat links as starting points, revalidate settings against the exact Windows release and organization policy, and never copy production secrets, credential material, internal topology or recovery keys into a public Git repository.
 
-
 ---
 
 # Part IV — Advanced Windows desktop security engineering (2026 edition)
@@ -1064,5 +1061,4 @@ Maintain a known-good Windows recovery drive, vendor firmware source list, verif
 - [Tor Browser](https://www.torproject.org/)
 
 **Author**  
-Developed by Gresa Hisa (@gresium)  
-GitHub: https://github.com/gresium
+Developed by Gresa Hisa

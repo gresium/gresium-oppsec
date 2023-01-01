@@ -1,6 +1,5 @@
 # CRYPTO SCAM PROTECTION — PLAYBOOK
 
-**Version:** November 2026
 **Purpose:** One system that protects against technical, social-engineering and memecoin scams. Set it up once, then follow the checklists every time.
 
 Companion documents: **crypto-technical-scams.md**, **crypto-social-engineering-scams.md**, **memecoin-scams.md**, **crypto-scams-reference.md**, **crypto-self-custody-and-privacy.md**.

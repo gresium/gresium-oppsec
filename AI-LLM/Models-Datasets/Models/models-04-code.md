@@ -1,6 +1,6 @@
 # Models 04 — Code and Coding-Agent Models
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For a coding agent you can run on one 24 GB GPU, start with Qwen3.6-27B or Devstral Small 2. On a server, DeepSeek V4 / V4.1 Flash is the strongest permissively licensed option. For IDE tab-autocomplete (fill-in-the-middle), a small base model like Qwen2.5-Coder-7B is still the usual pick.
 

@@ -1,6 +1,6 @@
 # Burp Suite Community Edition: In-Depth Practical Guide
 
-Author: gresium
+Author: Gresa Hisa
 
 A manual web-testing handbook: tools, setup, workflows, use cases, reference lists, tips, troubleshooting, and hands-on exercises. Edition differences checked against PortSwigger's documentation on 5 November 2026. Interfaces change; use Settings search and the installed help when labels differ.
 

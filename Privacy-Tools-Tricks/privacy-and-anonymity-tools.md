@@ -4,7 +4,7 @@ An in-depth reference for protecting your identity and data online: threat model
 
 **Legend:** `Free` · `Freemium` (free tier + paid) · `Paid` · `OSS` (open source) · `Built-in` (part of the OS/app)
 
-> Status checked November 2026. Privacy tools and laws change fast — re-check anything critical. Nothing here is legal advice; privacy tools are legal in most countries, but **illegal activity stays illegal** regardless of the tools used.
+> Privacy tools and laws change fast — re-check anything critical. Nothing here is legal advice; privacy tools are legal in most countries, but **illegal activity stays illegal** regardless of the tools used.
 
 **Start here:** [Quick Picks — Log-Free Options](#quick-picks--log-free-options)
 
@@ -340,7 +340,6 @@ For one-off signups, downloads, and Wi-Fi portals — **never** for accounts you
 | Logging | Unverified claims; provider sees your IP | Provider sees forwarding metadata |
 
 Use temp mail **over a VPN/Tor** — otherwise the temp-mail site sees your real IP.
-
 
 ### Encryption
 - [GnuPG](https://gnupg.org) / Thunderbird built-in OpenPGP for PGP email.

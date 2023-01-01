@@ -1,6 +1,6 @@
 # Practical Social Engineering: A Primer for the Ethical Hacker — Summary & Study Notes
 
-**Author:** Joe Gray
+Author: Gresa Hisa
 **Publisher:** No Starch Press (final edition 2022; one of your two PDFs is the 2021 *Early Access* edition — both are the same book, just different layouts/stages)
 **ISBN:** 978-1-7185-0098-3 (print) · 978-1-7185-0099-0 (ebook)
 **Technical reviewer:** Ken Pyle

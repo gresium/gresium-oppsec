@@ -1,6 +1,6 @@
 # Models 09 — Image and Video Generation Models
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For anything commercial, use a checkpoint that is Apache-2.0 or MIT: Qwen-Image (best text inside images), Z-Image, FLUX.2 klein-4B, HiDream-O1 and Wan 2.2 for video. The best-known names (FLUX.2 dev, newer Wan versions) are either non-commercial or API-only, and licenses differ between checkpoints of the same family.
 

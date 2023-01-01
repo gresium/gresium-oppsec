@@ -1,6 +1,6 @@
 # Deepfake and voice-cloning tools — detailed assessment reference
 
-Research updated: 3 November 2026. Use consenting participants or dedicated synthetic identities. Primary projects and vendor documentation are linked. These are researched candidates, not an independently benchmarked league table.
+Use consenting participants or dedicated synthetic identities. Primary projects and vendor documentation are linked. These are researched candidates, not an independently benchmarked league table.
 
 Text-to-speech generates audio from words. Voice conversion transforms an existing performance. Face swapping changes identity in imagery; portrait animation transfers motion. A detector evaluates media but does not generate it. These roles matter more than a generic “best deepfake tool” ranking.
 

@@ -1,6 +1,5 @@
 # TECHNICAL CRYPTO SCAMS — BRIEF REFERENCE
 
-**Version:** November 2026
 **Scope:** Scams and attacks that rely on technology rather than mainly on persuasion. One line on what each is, one line on how to stop it. Memecoins are covered separately. Social-engineering scams are in **crypto-scams-reference.md**.
 
 ---

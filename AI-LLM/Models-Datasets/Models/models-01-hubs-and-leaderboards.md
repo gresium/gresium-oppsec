@@ -1,6 +1,6 @@
 # Models 01 — Where to Find Models and How to Choose
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 Download almost everything from Hugging Face, run it locally with Ollama or llama.cpp, and pick between candidates with Artificial Analysis and LMArena, then test on your own data. Hugging Face's old Open LLM Leaderboard is archived, so ignore guides that still quote its scores.
 

@@ -1,6 +1,6 @@
 # Models 10 — Tabular and Time Series Models
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For tables, gradient-boosted trees (XGBoost, LightGBM, CatBoost) are still the default, and tabular foundation models like TabPFN now beat them on small to medium datasets without tuning. For forecasting, Chronos-2, TiRex-2 and Toto 2.0 are the strongest Apache-2.0 time series models; the top-scoring TimesFM 3.0 is research-only. Always compare against a simple baseline first.
 

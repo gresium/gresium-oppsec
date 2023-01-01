@@ -1,6 +1,6 @@
 # Wireshark: Practical Guide, Tips, and Troubleshooting
 
-Author: gresium
+Author: Gresa Hisa
 
 A working reference for capturing traffic, understanding packets, investigating network problems, and analysing lab captures. Commands use example addresses: replace them with addresses from your own capture. Menu names can vary slightly between operating systems and versions.
 

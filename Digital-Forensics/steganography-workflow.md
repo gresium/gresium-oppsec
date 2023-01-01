@@ -1,6 +1,6 @@
 # Steganography Workflow with steghide
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Overview
 

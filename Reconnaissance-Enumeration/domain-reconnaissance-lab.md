@@ -1,6 +1,6 @@
 # Domain Reconnaissance and CDN Edge Observations
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Overview
 

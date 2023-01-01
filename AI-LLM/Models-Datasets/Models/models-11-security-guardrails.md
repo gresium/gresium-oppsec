@@ -1,6 +1,6 @@
 # Models 11 — Cybersecurity Models and Guardrails
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For security-specific language tasks (threat intel, CWE mapping, log and alert triage), Cisco's Foundation-Sec-8B family is the main open option and runs on one GPU. For filtering what goes into and out of your own LLM app, Qwen3Guard had the best recall in independent 2026 tests, and Llama Prompt Guard 2 is small enough to screen every request for prompt injection.
 

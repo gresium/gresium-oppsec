@@ -1,6 +1,5 @@
 # ANONYMOUS ACCESS AND SECURE SUBMISSION — FIELD MANUAL
 
-**Version:** November 2026 (expanded edition)
 **Purpose:** Researching onion services professionally, and passing sensitive material to a trusted recipient, without linking either activity to your identity.
 **Handling:** Keep this off devices tied to your identity. Read it on the clean system or on paper.
 

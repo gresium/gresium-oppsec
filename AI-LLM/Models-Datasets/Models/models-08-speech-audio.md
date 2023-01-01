@@ -1,6 +1,6 @@
 # Models 08 — Speech and Audio Models
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For English transcription the most accurate open model is NVIDIA's Nemotron 3.5 Transcribe (released 28 Oct 2026); for many languages Qwen3-ASR is the open leader; Whisper is no longer the most accurate but still has the biggest ecosystem and the most fine-tunes (including Swiss German). For speech output, Kokoro is the small fast default and Chatterbox the pick for voice cloning.
 

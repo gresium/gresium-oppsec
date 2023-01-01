@@ -1,6 +1,5 @@
 # CRYPTOCURRENCY — A BEGINNER'S INTRODUCTION
 
-**Version:** November 2026
 **Who this is for:** Anyone who wants to understand what cryptocurrencies are, where they came from, how the technology works, and how it all fits together, without prior knowledge.
 
 This is an explainer, not investment advice. For keeping crypto safe, see **crypto-self-custody-and-privacy.md** and the scam references. For the cryptography underneath, see **hashing-reference.md** and **encryption-reference.md**.

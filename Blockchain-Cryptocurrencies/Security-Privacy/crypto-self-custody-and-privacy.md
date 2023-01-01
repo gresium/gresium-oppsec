@@ -1,6 +1,5 @@
 # CRYPTO SELF-CUSTODY AND PRIVACY — FIELD MANUAL
 
-**Version:** November 2026 (with device settings reference and DIY builds)
 **Purpose:** Hold crypto assets securely in your own custody, keep your holdings and identity private, and stay inside the law.
 **Handling:** This manual contains no secrets. The forms in Section 30 are designed so that **no seed, passphrase or PIN is ever written on them**.
 

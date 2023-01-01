@@ -1,6 +1,6 @@
 # Models 05 — Small and On-Device Models (under ≈10B)
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 Gemma 4 E2B / E4B and the Qwen3.5 small series are the strongest small models of 2026, and both handle images (Gemma 4 small models also audio). These run on a phone, a Raspberry Pi-class board or a normal laptop, and they are the cheapest models to fine-tune for one specific job.
 

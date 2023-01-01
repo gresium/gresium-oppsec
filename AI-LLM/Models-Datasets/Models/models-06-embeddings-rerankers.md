@@ -1,6 +1,6 @@
 # Models 06 — Embedding and Reranker Models (Search, RAG, Clustering)
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 For self-hosted search or RAG, Qwen3-Embedding is the strongest open option (and leads MTEB multilingual and code), BGE-M3 is the best all-rounder if you want hybrid dense + sparse search from one model, and a reranker on top usually improves results more than switching embedding models.
 

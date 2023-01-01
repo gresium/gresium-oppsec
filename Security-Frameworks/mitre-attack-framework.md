@@ -1,6 +1,6 @@
 # MITRE ATT&CK Framework: Overview and Hands-On Guide
 
-*As of 4 November 2026 · ATT&CK v20*
+* · ATT&CK v20*
 
 ## Contents
 
@@ -439,11 +439,9 @@ from mitreattack.stix20 import MitreAttackData
 
 attack = MitreAttackData("enterprise-attack.json")
 
-
 def active(obj):
     """Skip techniques MITRE has revoked or deprecated."""
     return not obj.get("revoked", False) and not obj.get("x_mitre_deprecated", False)
-
 
 # 1. Every technique a group uses (APT29 = G0016)
 group = attack.get_object_by_attack_id("G0016", "intrusion-set")

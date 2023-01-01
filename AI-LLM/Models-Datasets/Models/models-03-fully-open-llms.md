@@ -1,6 +1,6 @@
 # Models 03 — Fully Open LLMs (Weights + Data + Code)
 
-Part of [Resources for Models](resources-for-models.md). As of 4 Nov 2026.
+Part of [Resources for Models](resources-for-models.md).
 
 "Open weights" only means you can download the model. "Fully open" means the training data, training code and intermediate checkpoints are public too, so you can study, reproduce or continue training it. If you want to learn how LLMs are actually built, start here, not with the bigger open-weight models.
 

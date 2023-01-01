@@ -1,6 +1,6 @@
 # Secure File Storage and Access Monitoring on Linux
 
-**Author:** [gresium](https://github.com/gresium)
+Author: Gresa Hisa
 
 ## Overview
 

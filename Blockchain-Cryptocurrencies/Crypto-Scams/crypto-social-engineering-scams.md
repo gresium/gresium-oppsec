@@ -1,6 +1,5 @@
 # CRYPTO SOCIAL ENGINEERING SCAMS — BRIEF REFERENCE
 
-**Version:** November 2026
 **Scope:** Crypto scams that work mainly by manipulating people, not technology. One line on how each plays out, the giveaway, and the defence. Technical scams are in **crypto-technical-scams.md**. Memecoins are covered separately.
 
 ---

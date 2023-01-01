@@ -1,6 +1,6 @@
 # GPS and location manipulation — practical tool reference
 
-Research updated: 3 November 2026. Primary sources are linked below. Capabilities were researched, not certified by hands-on testing on every OS, phone or receiver.
+Primary sources are linked below. Capabilities were researched, not certified by hands-on testing on every OS, phone or receiver.
 
 There are three distinct targets: the application's location input, the operating system's reported location, and the receiver's actual GNSS radio input. Choose tooling for the layer under assessment. A VPN changes network egress and may change IP geolocation; it does not itself change GNSS coordinates.
 
