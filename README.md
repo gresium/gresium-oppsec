@@ -16,4 +16,7 @@ Open for Discussions
 
 ---
 
-Author: Gresa Hisa
+<p align="center">
+  Author<br>
+  <b>Gresa Hisa</b>
+</p>
