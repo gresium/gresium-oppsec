@@ -468,3 +468,11 @@ Fill in the current stage from the annual assessment (GV-02) and set targets wit
 | --- | --- | --- | --- | --- |
 | 1.0 | `[YYYY-MM-DD]` | `[Name]` | Initial version | `[Name]` |
 | | | | | |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

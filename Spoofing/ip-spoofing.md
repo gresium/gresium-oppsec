@@ -147,3 +147,11 @@ session), which is really an ARP/MITM capability — see **ARP Spoofing**.
 
 > SYN-flood resilience testing of your own host → **DoS / Stress Testing**. The
 > idle scan command reference → **Nmap**. On-path hijack → **ARP Spoofing**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -55,3 +55,11 @@ This assessment covered one installation. The evidence does not establish whethe
 - Before reusing the supplementary blocker, have a locksmith check whether it can be refitted securely and still works as intended.
 - If the room requires restricted access, install a lock appropriate to that requirement and secure the handle plate against removal from the unsecured side.
 - Repeat the assessment after remediation. Agree on a target resistance time beforehand, record elapsed time, and verify that the door stays secured throughout the test and still operates correctly with the key afterward.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -29,3 +29,11 @@ Gemma 4 E2B / E4B and the Qwen3.5 small series are the strongest small models of
 A fine-tuned 1–4B model often beats a 70B general model on one narrow task (classification, extraction, a fixed format). Fine-tune with [Unsloth](https://github.com/unslothai/unsloth) on a free Colab or Kaggle GPU.
 
 Sources: [Small language models guide (BentoML)](https://bentoml.com/blog/the-best-open-source-small-language-models), [Small LLMs for local deployment (Ertas)](https://www.ertas.ai/best/best-small-llm-for-local-deployment), [Small models under 10B (Labellerr)](https://www.labellerr.com/blog/best-small-language-models-under-10b-parameters/), [SLM business guide (Digital Applied)](https://www.digitalapplied.com/blog/small-language-models-business-guide-gemma-phi-qwen).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

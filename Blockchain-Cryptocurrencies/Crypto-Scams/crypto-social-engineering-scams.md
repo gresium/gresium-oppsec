@@ -226,3 +226,11 @@ Recognising these lines stops most scams early.
 6. **Report** to the police (Switzerland: cantonal police and the Federal Office for Cyber Security reporting form), the platform involved, and scam-address databases.
 7. **Expect recovery scammers.** Ignore anyone offering to get your money back for a fee.
 8. **Talk to someone.** Being scammed is common and isn't a personal failure. Shame keeps people quiet, and silence helps scammers.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

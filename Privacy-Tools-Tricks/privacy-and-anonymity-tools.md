@@ -614,3 +614,11 @@ Legitimate uses: journalism, activism, research, separating work and private lif
 3. Send data-broker opt-outs / GDPR erasure requests; consider a paid removal service.
 4. Request search-result removals (Google "Results about you").
 5. Move remaining accounts to aliases; repeat checks every 3–6 months.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

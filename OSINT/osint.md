@@ -195,3 +195,11 @@ cat subs.txt | httpx -silent -json | jq -r '[.url,.status_code,.tech] | @tsv' | 
 - Strip metadata from public files (`exiftool -all=`).
 - Lock down cloud buckets; disable open directory listing.
 - Minimise what staff publish (profiles, out-of-office, job posts that leak the tech stack).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

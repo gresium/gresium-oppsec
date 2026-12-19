@@ -37,3 +37,11 @@ For anything commercial, use a checkpoint that is Apache-2.0 or MIT: Qwen-Image 
 Do not generate images of real people without consent, and check the license line by line before you put any of these in a paid product.
 
 Sources: [Open-source image model license matrix, Aug 2026 (InVideo)](https://invideo.io/blog/open-source-image-models-licenses/), [Best open-source image generation models 2026 (Thunder Compute)](https://thundercompute.com/blog/best-open-source-image-generation-models), [Local image generation (PromptQuorum)](https://www.promptquorum.com/power-local-llm/local-ai-image-generation-vs-cloud), [Top open-source image generators (Second Talent)](https://www.secondtalent.com/resources/top-open-source-ai-image-generators/).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

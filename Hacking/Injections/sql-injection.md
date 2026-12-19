@@ -186,3 +186,11 @@ nosqlmap          # automation
 - **Least privilege** DB accounts (no `FILE`, no DBA for the web app).
 - Input validation / allow-lists; a **WAF** as defence-in-depth, not the fix.
 - Don't expose raw DB errors to users.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

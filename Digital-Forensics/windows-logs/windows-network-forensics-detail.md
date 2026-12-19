@@ -720,3 +720,11 @@ wevtutil qe Security /q:"*[System[EventID=4624 and TimeCreated[@SystemTime>='202
 5. **Timestamps are everything.** Always note whether times are local or UTC. When presenting evidence, state the timezone explicitly.
 
 6. **Export early, export often.** Logs don't wait for you. If you find something relevant, export it immediately — as PDF, HTML, and `.evtx` — because tomorrow it might be overwritten.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

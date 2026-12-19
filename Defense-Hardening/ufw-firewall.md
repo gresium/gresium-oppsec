@@ -233,3 +233,11 @@ sudo iptables -A INPUT -j LOG --log-prefix "FW-DROP: " --log-level 4    # log be
 # ship /var/log/ufw.log or kern.log to your SIEM (rsyslog/journald -> Loki/ELK/Wazuh)
 sudo grep 'FW-DROP' /var/log/kern.log | awk '{print $NF}' | sort | uniq -c | sort -rn
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

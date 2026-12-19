@@ -141,3 +141,11 @@ This was a large-scale SSH brute-force attack aimed at gaining privileged access
 # Author
 Author: Gresa Hisa
 AI & Cybersecurity Engineer
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

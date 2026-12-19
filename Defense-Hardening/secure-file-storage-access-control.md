@@ -161,3 +161,10 @@ systemctl status apache2
 
 This project combines prevention, evidence collection, and visibility. Its main improvements are directory traversal permissions, an explicit event pipeline, and a protected dashboard. Enterprise-readiness would require further validation of reliability, access controls, retention, and operational failure handling.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

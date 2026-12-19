@@ -26,3 +26,11 @@ Part of [Resources for Models](resources-for-models.md).
 Pair these with the datasets in "Resources for Datasets" (FineWeb-Edu, Dolma 3, Tulu 3 / Dolci) to train end to end.
 
 Sources: [OLMo 3 technical report](https://arxiv.org/pdf/2512.13961), [Apertus 1.5 (CSCS)](https://www.cscs.ch/science/computer-science-hpc/2026/apertus-15-building-the-next-generation-of-open-ai-infrastructure), [Apertus (Wikipedia)](https://en.wikipedia.org/wiki/Apertus_(LLM)), [NVIDIA Nemotron LLM info](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/llm-info/), [K2 Horizon data release (IFM)](https://x.com/IFM_AI/status/2113677853355295200), [Common Pile paper](https://arxiv.org/abs/2506.05209).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -164,3 +164,11 @@ ASVspoof consortium     challenge papers (2019/2021/2024) — audio anti-spoofin
 > these calls → **Caller ID & SMS Spoofing**. The factors they target → **MFA
 > Hacking**. (Verify every citation's exact year/venue/pages before it goes in the
 > thesis — I can look these up and format them if web search is on.)
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

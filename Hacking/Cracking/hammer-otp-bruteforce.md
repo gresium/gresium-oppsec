@@ -33,3 +33,11 @@ for otp in range(0, 10000):
   restart the forgot-password flow to get fresh `PHPSESSID` + `s=`.
 - Verify imports and variable definitions at the top before running.
 - Rotating `X-Forwarded-For` is what defeats per-IP throttling.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

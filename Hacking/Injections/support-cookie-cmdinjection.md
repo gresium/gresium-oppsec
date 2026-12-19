@@ -23,3 +23,11 @@ curl -b /tmp/s.txt -X POST http://TARGET/dashboard.php \
 ## Dead ends (skip these)
 SQLi/sqlmap on login, hydra+rockyou, LFI via `skin` (only loaded `/skins/*.css`),
 PHP filter wrappers, IDOR on `/api.php/user/1`.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

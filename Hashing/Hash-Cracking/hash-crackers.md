@@ -503,3 +503,11 @@ It'll print a ranked list of likely algorithms based on hash length/structure. A
 - **Salted hashes must be attacked per-hash, live** — no shared rainbow table shortcut across accounts, unlike unsalted MD5/SHA1 where online lookup databases sometimes already have the answer for common passwords. See Part 0.5 for the full salt/pepper/rainbow-table breakdown.
 - **Peppered hashes can't be cracked from a DB dump alone, ever** — missing the pepper means every guess you hash is structurally wrong, not just slow to find. If nothing cracks even against passwords you're confident are weak, suspect a pepper before assuming the passwords are just strong.
 - **Scope:** only crack hashes you own or have explicit written authorization to test — your own accounts, lab VMs, CTFs, or a signed pentest engagement. Cracking someone else's credentials without permission is illegal in essentially every jurisdiction.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

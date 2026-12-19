@@ -170,3 +170,11 @@ Always confirm the finding manually before firing an exploit — scanners false-
 cat /etc/shadow                                # crack with john (unshadow) / hashcat -m 1800
 # Windows: dump SAM/LSASS (see Active Directory file)
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

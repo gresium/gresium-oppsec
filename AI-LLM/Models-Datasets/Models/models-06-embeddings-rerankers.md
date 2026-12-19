@@ -35,3 +35,11 @@ For self-hosted search or RAG, Qwen3-Embedding is the strongest open option (and
 Check the live [MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard) and filter by language and task: the overall average hides big differences, and a model that is best for English retrieval may be mediocre for German.
 
 Sources: [Best embedding models for RAG 2026 (Techsy)](https://techsy.io/en/blog/best-embedding-models-for-rag), [Embedding models compared (Datallmlab)](https://www.datallmlab.com/blog/best-embedding-models.html), [Best embedding models 2026 (FutureAGI)](https://futureagi.com/blogs/best-embedding-models-2025).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

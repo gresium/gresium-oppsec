@@ -588,3 +588,11 @@ DON'T roll your own. DON'T encrypt passwords (hash them). Kerckhoffs: only the K
 ---
 
 Sources for dated facts: NIST finalized FIPS 203/204/205 in August 2024 and selected HQC in March 2025 ([summary](https://www.ampcuscyber.com/knowledge-hub/what-are-nists-finalized-post-quantum-cryptography-standards/)); verify against NIST's own publications.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

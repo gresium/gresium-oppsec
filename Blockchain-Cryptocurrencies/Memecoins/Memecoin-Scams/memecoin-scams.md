@@ -349,3 +349,11 @@ BURNER WALLET only. Small amounts. Low slippage. Revoke approvals.
 AFTER A RUG: no CTO donations, no V2 claims, no recovery services.
 Only use money you can lose completely.
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

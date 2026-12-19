@@ -1,3 +1,9 @@
 # Jailbreaking via Files & Encoding
 
-Author: Gresa Hisa
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

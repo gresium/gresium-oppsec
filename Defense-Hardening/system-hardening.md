@@ -542,3 +542,11 @@ Store baselines in Git, review changes via pull requests, and run compliance sca
 3. Scan weekly (OpenSCAP / HardeningKitty / Prowler / Wazuh SCA).
 4. Alert on drift; ticket remediation.
 5. Review exceptions quarterly; update baselines when new OS versions ship.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -124,3 +124,11 @@ Native VLAN        set an unused native VLAN, tag it -> stops double-tagging
 802.1X             only authenticated devices get a port
 Storm control      cap broadcast/unknown-unicast rate per port
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

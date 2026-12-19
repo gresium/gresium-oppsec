@@ -118,3 +118,10 @@ Use the same passphrase for embedding and extraction. A successful cmp returns z
 
 The useful demonstration is an entire round trip: embed a file, recover it, and verify the recovered bytes match the original. The Bash improvements make errors visible rather than reporting success unconditionally.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

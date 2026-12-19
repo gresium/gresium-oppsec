@@ -180,3 +180,11 @@ start C:\ProgramData\Microsoft\Windows\WlanReport\wlan-report-latest.html
 - When local logs are gone, the network infrastructure is your best source
 - Layer your evidence: combine logon times + DHCP activity + file timestamps for a stronger case
 - Always export and save logs as PDF/HTML when you find what you need — they won't be there forever
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

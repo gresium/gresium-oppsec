@@ -310,3 +310,11 @@ and `dalfox --waf-evasion` / custom tampers. Confirm which WAF first (`wafw00f`)
 - Avoid dangerous sinks (`innerHTML`, `document.write`, `eval`); use `textContent`.
 - Sanitise rich HTML with a vetted, maintained library (**DOMPurify**) — and keep it updated (mXSS bypasses target old versions).
 - Server-side input validation with allow-lists; a WAF as defence-in-depth, not the fix.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

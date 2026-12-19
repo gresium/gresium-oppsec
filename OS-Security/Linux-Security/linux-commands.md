@@ -299,3 +299,11 @@ Save work before running these commands.
 | `sudo shutdown -c` | Cancel a scheduled shutdown. |
 | `sudo systemctl reboot` | Restart the system. |
 | `sudo systemctl poweroff` | Power off the system. |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

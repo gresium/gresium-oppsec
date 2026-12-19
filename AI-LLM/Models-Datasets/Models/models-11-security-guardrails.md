@@ -34,3 +34,11 @@ Recall and F1 below are from an independent benchmark of 14 open guard models (7
 Use two layers in practice: a tiny prompt-injection filter on every input, plus a content classifier on inputs and outputs. Test both with your own attack prompts, since rankings change with the dataset.
 
 Sources: [Foundation-Sec-8B-Reasoning paper](https://arxiv.org/html/2601.21051v1), [Foundation-Sec-8B paper](https://huggingface.co/papers/2504.21039), [Cisco Foundation-sec (SC World)](https://www.scworld.com/brief/cisco-meta-push-open-source-ai-for-cybersecurity), [Benchmarking open-source guard models (arXiv)](https://arxiv.org/abs/2605.28830), [Best open-weight guardrail models 2026 (Presenc)](https://presenc.ai/research/best-open-weight-guardrail-and-safety-models-2026), [Qwen3Guard report](https://arxiv.org/abs/2510.14276v1).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -1,3 +1,9 @@
 # Prompt Injection
 
-Author: Gresa Hisa
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

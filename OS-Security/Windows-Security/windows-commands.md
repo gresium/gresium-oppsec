@@ -161,3 +161,11 @@ A router that ignores or limits diagnostic requests can appear to lose packets e
 
 Source attribution retained from the supplied reference: `in/harunseker/`.
 Formatting and selected examples have been revised.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

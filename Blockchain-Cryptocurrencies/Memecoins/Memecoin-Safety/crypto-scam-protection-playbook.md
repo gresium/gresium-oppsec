@@ -384,3 +384,11 @@ ACCOUNTS: hardware keys, no SMS 2FA, carrier PIN, withdrawal allowlist.
 INFO: never post holdings. Aliases. Assume your data leaked.
 HIT? Revoke + move funds now -> document -> report -> ignore "recovery" offers.
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

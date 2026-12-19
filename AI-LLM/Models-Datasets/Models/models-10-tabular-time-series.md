@@ -34,3 +34,11 @@ Benchmarks: [GIFT-Eval](https://huggingface.co/spaces/Salesforce/GIFT-Eval) and 
 **For trading data:** these models are trained on general series (sales, sensors, traffic). Price returns are close to random, so a good GIFT-Eval score says nothing about trading edge; test any model with walk-forward backtests including fees and slippage, and against a naive baseline.
 
 Sources: [Time series foundation models compared, Oct 2026 (Pasquale Pillitteri)](https://pasqualepillitteri.it/en/news/26634/time-series-ai-compared-timesfm-chronos-timestral), [Best open-weight time series models 2026 (Presenc)](https://presenc.ai/research/best-open-weight-time-series-models-2026), [TimesFM vs Chronos vs Moirai (Beri)](https://www.beri.net/article/timesfm-vs-chronos-vs-moirai-time-series-foundation-model-licence-bigquery-sagemaker-cost-2026), [TabPFN-2.5 paper](https://arxiv.org/pdf/2511.08667), [Prior Labs model licenses](https://docs.priorlabs.ai/models).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

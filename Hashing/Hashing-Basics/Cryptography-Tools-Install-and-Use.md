@@ -507,3 +507,11 @@ Keep an eye on the future: RSA and elliptic curves (incl. Ed25519/X25519) are sa
 - [OpenSSL 3.5 genpkey docs](https://docs.openssl.org/3.5/man1/openssl-genpkey) (ML-KEM, ML-DSA)
 - [NIST PQC forum: FIPS 206 status](https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/1HXzjlMUU6Y/m/KNSPqC02BgAJ) (FN-DSA still in approval, April 2026)
 - Commands tested on Linux with GnuPG 2.4, OpenSSL 3.0, age 1.1, 7-Zip 23.01, scrypt, ccrypt 1.11, gocryptfs, minisign 0.11 and cryptsetup (LUKS format only). Not tested here: VeraCrypt, LUKS open/mount, `age-keygen -pq`
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

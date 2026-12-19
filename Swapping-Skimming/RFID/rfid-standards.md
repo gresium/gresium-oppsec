@@ -151,3 +151,11 @@ If a system just checks "did I see this exact bit sequence before and does it ma
 ## Scope
 
 Reading, testing, and cloning cards you own, or systems you have explicit written authorization to test, is normal security auditing work. Cloning or reading someone else's card, badge, or payment card without their permission is illegal in essentially every jurisdiction (unauthorized access device fraud, computer misuse, etc.) regardless of how trivial the attack is technically.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

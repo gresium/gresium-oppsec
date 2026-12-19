@@ -224,3 +224,11 @@ sudo airodump-ng -c 1,6,11 wlan0mon           # lock to common channels (don't m
 - Pick a passphrase that won't appear in `rockyou.txt` or any leak list.
 - For business networks use **WPA2/3-Enterprise (802.1X)** instead of a shared key.
 - Enable **PMF / 802.11w** (management frame protection) to blunt deauth attacks.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

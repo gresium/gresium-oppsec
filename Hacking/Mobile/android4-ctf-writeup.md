@@ -375,3 +375,10 @@ Shut down the target or restore the baseline snapshot. Disconnecting the client 
 - [Android Developers — ADB](https://developer.android.com/tools/adb): tool reference.
 - The exploitation sequence and recorded flag above come from the supplied personal lab notes. No additional steps from third-party walkthroughs are claimed as work completed in this lab.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

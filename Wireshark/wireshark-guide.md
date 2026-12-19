@@ -788,3 +788,11 @@ Use the installed Help pages when menu labels or fields differ; the online user 
 - [Sample Captures](https://wiki.wireshark.org/SampleCaptures) — practice files; inspect extracted content as untrusted.
 
 This guide consolidates the seven unique filters in the supplied notes and adds original practical workflows. Commands are reference examples, not results from a capture performed on your machine.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

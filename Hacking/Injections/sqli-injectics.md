@@ -20,3 +20,11 @@ admin@injectics.thm'-- -
 All Intruder responses returning "Invalid email or password" with equal lengths =
 filter still eating the payload, or wrong field. The real breakthrough came from
 `/mail.log` on the target (check it for the intended path).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

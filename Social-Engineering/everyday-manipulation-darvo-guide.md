@@ -394,3 +394,11 @@ Most people use some of these tactics sometimes — especially under stress or b
 > 8. **Sextortion: don't pay, don't delete, report.**
 > 9. **Confused, guilty, walking on eggshells** = something's wrong — talk to someone.
 > 10. **In danger? Call your emergency number.** Help exists in every country.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

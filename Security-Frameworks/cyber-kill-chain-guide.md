@@ -483,3 +483,11 @@ Some publisher sites restrict automated access or move documents. If a direct PD
 ---
 
 Cyber Kill Chain is a Lockheed Martin framework. This guide is an independent educational explanation and does not imply endorsement by Lockheed Martin.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

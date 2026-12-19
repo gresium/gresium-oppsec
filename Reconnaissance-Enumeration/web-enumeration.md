@@ -255,3 +255,11 @@ kr scan live.txt -w routes-large.kite             # kiterunner API route brute
 | `/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt` | thorough directories |
 | `/usr/share/wordlists/rockyou.txt` | passwords (`gunzip` it first) |
 | `/usr/share/seclists/` | huge collection — `sudo apt install seclists` |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

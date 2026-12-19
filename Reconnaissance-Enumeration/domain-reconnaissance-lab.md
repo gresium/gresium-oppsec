@@ -123,3 +123,10 @@ The companion document lists further Nmap checks and Metasploit HTTP version, ti
 
 The useful lesson is scope: reconnaissance of a CDN-fronted hostname provides one view of the deployment. A careful report explains that view and its limits rather than interpreting limited discoveries as proof of security.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

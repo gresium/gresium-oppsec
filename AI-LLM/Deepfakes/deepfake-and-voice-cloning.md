@@ -188,3 +188,10 @@ Resemble's former commercial voice-generation offering is deliberately excluded:
 
 No generator here is claimed to defeat every liveness system, detector or human review process. Retain the exact release, model, hardware and test channel so another assessor can reproduce the result.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

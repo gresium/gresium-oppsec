@@ -189,3 +189,11 @@ grep -EiI 'password|secret|api[_-]?key|BEGIN RSA' dumped_pages.txt
 - Keep sensitive files out of web roots; disable directory listing (`Options -Indexes`).
 - `X-Robots-Tag: noindex` for files that must stay out of search (robots.txt is public and only advisory).
 - Lock down cloud buckets; never commit secrets — scan with gitleaks in CI.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

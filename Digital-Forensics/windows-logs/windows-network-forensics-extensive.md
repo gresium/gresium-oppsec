@@ -1670,3 +1670,11 @@ Write-Host "Forensic snapshot saved to $out"
 9. **Integrity matters.** Hash your exports, document your process, preserve native .evtx files alongside human-readable exports. Evidence that can't be verified isn't evidence.
 
 10. **Know what's not there.** Being able to explain why a log entry is missing (circular buffer, default 1 MB size, 30 events/day = overwritten after 3 weeks) is itself forensically valuable — it shows you understand the system and aren't hiding anything.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

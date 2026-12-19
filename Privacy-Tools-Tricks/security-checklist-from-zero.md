@@ -184,3 +184,11 @@ Your email account and phone number are the master keys to everything else — s
 |  Solid | Phases 1–2 complete |
 |  Strong | Phases 1–3 complete + daily/weekly routines |
 |  High-risk ready | All phases + professional review + practiced incident plan |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

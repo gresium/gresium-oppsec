@@ -64,3 +64,11 @@ For Mixture-of-Experts (MoE) models like "35B-A3B": the **total** size (35B) dec
 - Licenses attach to the **checkpoint**, not the family. Two models with the same name can have different licenses.
 
 Sources: [LLM leaderboards compared (Tech Insider)](https://tech-insider.org/llm-leaderboard-lmarena-vs-artificial-analysis-2026/), [Hugging Face leaderboards docs](https://huggingface.co/docs/leaderboards), [paperswithcode.co relaunch](https://reddit.sentinel-team.org/posts/1tmawv5/snapshots/2026-05-25T21%3A09%3A25.753394Z).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

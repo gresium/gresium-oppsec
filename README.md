@@ -16,7 +16,8 @@ Open for Discussions
 
 ---
 
-<p align="center">
-  Author<br>
-  <b>Gresa Hisa</b>
-</p>
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

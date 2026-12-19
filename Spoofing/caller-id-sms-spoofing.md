@@ -56,3 +56,11 @@ Orgs          SIP trunk ACLs; validate P-Asserted-Identity; never authenticate a
 > SIM swapping (taking over the number itself) is its own file. Vishing/smishing
 > pretext and psychology → **Social Engineering**. Look-alike links in smishing →
 > **Web & Domain Spoofing**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

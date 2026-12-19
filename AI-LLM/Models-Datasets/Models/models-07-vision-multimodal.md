@@ -41,3 +41,11 @@ For "chat about an image or document", most new general LLMs (Qwen3.5/3.6, Gemma
 | [Docling](https://github.com/docling-project/docling) (IBM) | MIT | Converts PDFs, DOCX, slides to Markdown/JSON for RAG |
 
 Sources: [Best open-source computer vision models (Roboflow)](https://blog.roboflow.com/best-open-source-computer-vision-models/), [SAM 3 vs YOLO26 (Roboflow Playground)](https://playground.roboflow.com/models/compare/sam-3-vs-yolo26), [DeepSeek V4 vision weights (RuntimeWire)](https://runtimewire.com/article/deepseek-publishes-v4-flash-vision-open-weights).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

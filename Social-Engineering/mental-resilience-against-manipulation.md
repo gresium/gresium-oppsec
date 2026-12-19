@@ -414,3 +414,11 @@ Manipulation succeeds when **you** convince yourself it's fine. Listen for these
 > 8. **Short no, no excuses.** Repeat, don't debate.
 > 9. **"Just this once"** = stop and tell someone.
 > 10. **My circle can challenge me** — and I thank them for it.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

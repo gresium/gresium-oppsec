@@ -291,3 +291,11 @@ For recent news, search local publishers and official press pages for the name p
 - [Bellingcat Online Investigations Toolkit](https://bellingcat.gitbook.io/toolkit) for additional techniques and country-specific tools.
 - [Companies House overseas registries](https://www.gov.uk/government/publications/overseas-registries/overseas-registries) for company registers beyond the examples above.
 - [National Library of Australia overseas newspapers guide](https://www.library.gov.au/research/research-guides-0/overseas-newspapers-research-guide) for national press collections.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

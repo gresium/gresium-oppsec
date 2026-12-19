@@ -210,3 +210,11 @@ MATCH (u:User {owned:true})-[:AdminTo]->(c:Computer) RETURN u.name,c.name
 - Remove **"do not require preauth"** (stops AS-REP roasting).
 - Tier admin accounts; monitor for **DCSync**, ticket anomalies, and ADCS abuse.
 - Patch ADCS templates (ESC1–ESC8); restrict enrollment rights.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

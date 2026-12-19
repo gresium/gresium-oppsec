@@ -1352,3 +1352,11 @@ For a negative result, say “this variation did not demonstrate the issue under
 ### Suggested order
 
 Learn capture, HTTP, scope and Repeater first. Then practise access control, sessions, basic input handling and APIs. Add small Intruder tests, Comparer and Decoder as needed. Move to browser-origin behaviour, DOM analysis, business logic and specialist protocol topics once you can explain the baseline request and the security rule being tested. Some Academy exercises or convenience features assume Professional; read each lab's requirements and distinguish the underlying manual test from paid automation.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

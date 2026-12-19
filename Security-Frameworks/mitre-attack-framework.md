@@ -597,3 +597,11 @@ ATT&CK turns "we got hacked" into a precise list of behaviors, each with an ID, 
 - [CISA, Best Practices for MITRE ATT&CK Mapping (January 2023)](https://www.cisa.gov/sites/default/files/2023-01/Best%20Practices%20for%20MITRE%20ATTCK%20Mapping.pdf): mapping method, mistakes and biases
 - [mitreattack-python documentation](https://mitreattack-python.readthedocs.io/en/latest/mitre_attack_data/mitre_attack_data.html): API used in section 12
 - Code in sections 10 and 12 was run against the ATT&CK v20 Enterprise data on 4 November 2026.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

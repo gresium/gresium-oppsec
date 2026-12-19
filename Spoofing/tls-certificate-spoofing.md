@@ -100,3 +100,11 @@ mTLS               mutual certs for internal service-to-service
 > The MITM position → **ARP Spoofing** / **DNS Spoofing**. Clock tricks that expire
 > or re-validate certs → **NTP / Time Spoofing**. Fake sites behind the cert →
 > **Web & Domain Spoofing**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

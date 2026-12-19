@@ -213,3 +213,11 @@ Poisoning** → **Active Directory**). TCP session hijack (seq/ack takeover) is 
 on-path cousin of **IP Spoofing**.
 
 > Layer-2 CAM/VLAN/STP attacks → **MAC Flooding & Layer-2 Attacks**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

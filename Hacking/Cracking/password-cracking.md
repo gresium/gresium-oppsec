@@ -161,3 +161,11 @@ hashcat ... -S --session job1             # restore: hashcat --restore --session
 | `/usr/share/seclists/Passwords/` | many password lists |
 | `/usr/share/seclists/Usernames/` | username lists |
 | `/usr/share/wordlists/fasttrack.txt` | small, common passwords |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

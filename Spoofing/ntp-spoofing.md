@@ -90,3 +90,11 @@ Monitor          alert on large time steps, Kerberos SKEW errors, sudden cert-ex
 > The MITM position → **ARP Spoofing**. Serving yourself as NTP via option 42 →
 > **DHCP Spoofing**. Cert validity windows → **TLS / Certificate Spoofing**.
 > Kerberos skew in AD → **Active Directory**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

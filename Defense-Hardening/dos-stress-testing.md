@@ -272,3 +272,11 @@ watch -n1 'cat /proc/sys/net/netfilter/nf_conntrack_count; ss -s | head -1'
 - conntrack table filling → raise `nf_conntrack_max`, add SYN cookies (`net.ipv4.tcp_syncookies=1`).
 - CPU-bound on one endpoint → cache it, add a queue/timeout, or rate-limit that route specifically.
 - Upstream saturates before the app → you need CDN/scrubbing, not app tuning.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

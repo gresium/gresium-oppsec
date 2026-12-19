@@ -940,3 +940,11 @@ ACCESS IS LOGGED. Lawyer first. Legal channels first.
 
 IDENTIFIED? Stop. Destroy nothing. Lawyer. Say nothing.
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

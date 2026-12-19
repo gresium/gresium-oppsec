@@ -194,3 +194,11 @@ curl -s https://target/forgot -H 'X-Forwarded-Host: evil.tld' -d email=v@corp   
 > Lookalikes also feed **Email Spoofing**. Pointing a victim's DNS at your page →
 > **DNS Spoofing**. Reading plaintext behind the padlock → **TLS / Certificate
 > Spoofing**. Pretext/delivery → **Social Engineering**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

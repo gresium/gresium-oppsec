@@ -541,3 +541,11 @@ See **blockchain-analysis-tools.md** (explorers, Arkham, Breadcrumbs, MetaSleuth
 4. Network: who they amplify/are amplified by (Gephi).
 5. Ads: Meta Ad Library / Google Ads Transparency for paid campaigns.
 6. Archive everything before it gets deleted.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

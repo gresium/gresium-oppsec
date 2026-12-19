@@ -1188,3 +1188,11 @@ NUMBERS
 Emergency: ______   Police (local): ______   Fire: ______
 Security contact: ______   Family 1: ______   Family 2: ______
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -168,3 +168,11 @@ Use the original listing or provider’s own account history to confirm a match.
 ~~~
 
 Use a redacted identifier or nickname in the log. Keep private screenshots and account exports separate.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

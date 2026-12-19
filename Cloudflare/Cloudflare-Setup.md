@@ -1478,3 +1478,11 @@ Zero Trust (Account -> Zero Trust)
 - Managed Challenge: Cloudflare checks whether a real browser is behind a request.
 - ASN: the network number of an internet or cloud provider.
 - RDAP: the newer WHOIS.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

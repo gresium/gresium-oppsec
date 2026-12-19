@@ -96,3 +96,10 @@ Combining steganography with forensic techniques reveals covert channels
 Developed by Gresa Hisa
 AI & Cybersecurity Engineer 
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

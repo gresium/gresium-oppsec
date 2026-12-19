@@ -135,3 +135,11 @@ Deception                   honeyd/honeypots use OS spoofing defensively to misd
 
 > OS detection + evasion flags → **Nmap**. NAC device fingerprinting (and matching
 > hostname/DHCP option-55) → **MAC Spoofing**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

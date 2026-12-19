@@ -150,3 +150,10 @@ A useful location finding identifies which signal was manipulated, what the appl
 
 **Selection:** pymobiledevice3/Xcode for iOS developer-service workflows; an Android mock provider for physical Android; Playwright for web regression; Skydel/GSG-8 or a specified RF instrument for receiver-level work; LabSat for repeatable captured environments.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

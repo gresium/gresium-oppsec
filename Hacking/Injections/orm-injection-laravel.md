@@ -31,3 +31,11 @@ name->"%27)) LIMIT 10#     (URL-encode for a reverse proxy)
 - Vulnerable Eloquent method: `whereRaw()`.
 - Session cookie: `laravel_session` (via DevTools).
 - General ORM trivia: Hibernate is the ORM for Spring.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

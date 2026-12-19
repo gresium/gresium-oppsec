@@ -25,3 +25,11 @@ curl -s -X POST http://TARGET-IP:5000/REAL-ENDPOINT \
   ("Recommend Activity" / "Clone Album").
 - Flags shown in the task description are **example placeholders**, not your
   dynamically generated flag — read it from `getFlag.php` after the crash.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -141,3 +141,11 @@ everything above is a way around alignment rather than through it.
 
 > Phishing delivery/pretext/psychology → **Social Engineering**. Lookalike/IDN
 > domains also relate to the OPSEC / Darknet notes.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

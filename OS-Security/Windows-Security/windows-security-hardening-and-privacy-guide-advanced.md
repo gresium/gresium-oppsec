@@ -1060,5 +1060,10 @@ Maintain a known-good Windows recovery drive, vendor firmware source list, verif
 - [Microsoft Sysinternals](https://learn.microsoft.com/sysinternals/)
 - [Tor Browser](https://www.torproject.org/)
 
-**Author**  
-Developed by Gresa Hisa
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

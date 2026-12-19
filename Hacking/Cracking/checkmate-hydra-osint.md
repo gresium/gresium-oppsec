@@ -23,3 +23,11 @@ before cracking. Standard hashcat brute-force chokes on the non-standard length.
 
 ## SSH reuse (Level 5)
 Pattern `CapitalKeyword + Year + !` (e.g. `Excellence2024!`), hydra straight at SSH.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

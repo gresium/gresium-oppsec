@@ -222,3 +222,11 @@ For future assessments, preserving command output and relevant HTTP exchanges wo
 The saved notes document four captured flags and several examples of information disclosure within the VulnVMa lab.
 
 The assessment provided practice in service enumeration, web content discovery, source inspection, and HTTP traffic analysis. Its findings show how publicly accessible files, HTML comments, diagnostic pages, and application responses can expose information beyond what is visible through normal browsing.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

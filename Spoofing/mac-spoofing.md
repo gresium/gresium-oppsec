@@ -233,3 +233,11 @@ nmcli con mod "<conn>" 802-11-wireless.cloned-mac-address random
 
 > CAM flooding / VLAN hopping / DHCP starvation / STP → **MAC Flooding & Layer-2
 > Attacks**. Basic macchanger + MITM tooling → **Linux Networking**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

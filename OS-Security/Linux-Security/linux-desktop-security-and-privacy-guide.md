@@ -1925,5 +1925,10 @@ Resolve root causes and test a reversible fix; record changes. Security controls
 
 **Maintenance rule:** Re-check installer hashes, key fingerprints, package names, signing keys, repository layout, distro releases, and command syntax immediately before operational use. A command that was correct on one release or virtualized environment may be harmful or nonfunctional on another.
 
-**Author**  
-Developed by Gresa Hisa — AI & Cybersecurity Engineer | AI & Machine Learning Specialist
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

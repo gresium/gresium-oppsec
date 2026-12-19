@@ -33,3 +33,11 @@ for _ in range(MAX_LEN):
   confirm injection in Burp Repeater (`^ZZZZZ` should give 200).
 - Some endpoints need JSON (`pass: {"$regex": ...}`) instead of form data.
 - Reuse found passwords against SSH for other users (password reuse hint).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

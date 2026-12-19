@@ -30,3 +30,11 @@ curl -s "http://TARGET/global/code/actions.php" \
 ## Lesson
 When a known CVE exists, use the documented PoC directly rather than automated
 scanners that fight the lab's intended path.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

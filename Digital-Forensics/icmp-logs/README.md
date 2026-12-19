@@ -8,3 +8,11 @@
 With Scapy installed, run `python icmp_hunt.py icmp_practice.pcap` from the directory containing both files. Start with the highest-ranked pairs. Inspect the matching packets and compare their UTC times with Windows events. An incomplete capture can produce missing request/reply pairs, and legitimate diagnostics can use unusual packet sizes. Treat a score or rule match as a lead and corroborate it with other evidence.
 
 For host-side events and UTC timelines, see [Windows event log forensics](../windows-logs/windows-network-forensics.md).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

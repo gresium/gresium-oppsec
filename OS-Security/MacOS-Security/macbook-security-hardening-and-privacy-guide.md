@@ -669,3 +669,11 @@ A MacBook used for pentesting should pass a **workstation acceptance test**, not
 - [Tor Project support](https://support.torproject.org/)
 
 **Final standard:** Keep high-impact configuration changes auditable and recoverable. Treat client data and security-test output as confidential by default. Never confuse a tested security control with a proof of absolute safety.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

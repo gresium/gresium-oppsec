@@ -227,3 +227,11 @@ rustscan -a 192.168.1.10 -- -sV -sC            # fast port find, pipes into nmap
 naabu -host 192.168.1.10 -top-ports 1000       # ProjectDiscovery fast scanner
 unicornscan 192.168.1.10                        # asynchronous scanner
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

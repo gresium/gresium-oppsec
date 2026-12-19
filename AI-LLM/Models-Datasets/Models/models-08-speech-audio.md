@@ -43,3 +43,11 @@ Word error rates (WER, lower is better) are from the Hugging Face Open ASR Leade
 Voice cloning of real people needs their consent; several of these models add watermarks for that reason.
 
 Sources: [Best open-source STT models Oct 2026 (Apidog)](https://apidog.com/blog/best-open-source-speech-to-text-models/), [Open-source STT 2026 (Gladia)](https://www.gladia.io/blog/best-open-source-speech-to-text-models), [Speech recognition notes](https://knowledge-space.pages.dev/audio-voice/speech-recognition/), [Open-source TTS guide 2026 (TTS.ai)](https://tts.ai/blog/open-source-text-to-speech-guide-2026/?lang=am).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -43,3 +43,11 @@ The strongest open-weight models right now are Kimi K3, DeepSeek V4 / V4.1, GLM-
 Rankings in this space change every few weeks. Re-check [Artificial Analysis](https://artificialanalysis.ai) (open-weights filter) before committing to one.
 
 Sources: [Best open-source LLMs Nov 2026 (geotoolbox)](https://geotoolbox.ai/blog/best-open-source-llms), [Open-weight LLMs for enterprise (sysart)](https://sysart.consulting/insights/best-open-weight-llms-2026/), [DeepSeek V4 (Lambda)](https://lambda.ai/blog/deepseek-v4-the-most-expected-open-source-model), [Qwen3.6 open release](https://docs.apiyi.com/en/news/qwen-3-6-opensource-launch), [Gemma 4 (SiliconANGLE)](https://siliconangle.com/?p=737125), [Mistral Small 4 (llm-stats)](https://llm-stats.com/models/mistral-small-latest), [Apertus 1.5 (CSCS)](https://www.cscs.ch/science/computer-science-hpc/2026/apertus-15-building-the-next-generation-of-open-ai-infrastructure).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

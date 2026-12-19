@@ -390,3 +390,11 @@ Joe Gray (author); Ken Pyle (technical reviewer); Robert Cialdini; Troy Hunt (HI
 ---
 
 *Summary prepared from both supplied PDFs of Joe Gray's* Practical Social Engineering: A Primer for the Ethical Hacker *(No Starch Press). Paraphrased for study; consult the book itself for the full walkthroughs, figures, screenshots and exact commands. Everything here is intended for authorized, legal, defensive use.*
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -30,3 +30,11 @@ For a coding agent you can run on one 24 GB GPU, start with Qwen3.6-27B or Devst
 Check the coding leaderboards (SWE-bench Verified, Terminal-Bench, LiveCodeBench) for the latest numbers; vendor-reported scores are usually higher than independent ones.
 
 Sources: [Best open-weight LLMs for coding 2026 (Hashnode)](https://hashnode.com/blog/best-open-weight-llms), [DeepSeek V4 vs Qwen3-Coder vs Devstral 2 (Tech Insider)](https://tech-insider.org/ca/?p=1538), [Devstral 2 review](https://localaimaster.com/models/devstral), [Best local LLM for coding](https://bestllmfor.com/guide/meilleur-llm-local-pour-coder-2026-devstral-qwen3-coder/).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

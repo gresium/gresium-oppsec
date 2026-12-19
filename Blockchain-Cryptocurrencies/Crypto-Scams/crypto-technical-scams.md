@@ -219,3 +219,11 @@ DEVICES: dedicated crypto device, separate browser profile, current firmware.
 ACCOUNTS: hardware keys, no SMS 2FA, carrier PIN, no withdrawal rights on API keys.
 REVOKE: review and revoke approvals regularly.
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

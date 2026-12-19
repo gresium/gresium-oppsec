@@ -337,3 +337,11 @@ Detection metrics / surveys
 does not include, and should not be used for, producing non-consensual or deceptive
 impersonations of real people. For the detection/defense and legal-landscape side, see
 the companion deepfake chapter.*
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

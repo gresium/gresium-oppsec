@@ -21,3 +21,11 @@ Where to get open models for ML and LLM building, and which ones are worth using
 1. **Check the license of the exact checkpoint.** The same family can have Apache-2.0, custom and non-commercial versions side by side.
 2. **Test on your own data.** Leaderboards and vendor numbers are a shortlist, not a decision. 20–50 real examples tell you more.
 3. **Re-check before you commit.** Open models change every few weeks; these files are a snapshot from early November 2026.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

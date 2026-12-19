@@ -28,3 +28,11 @@ hashdump            # format is LM:NTLM  -> answer is the NTLM part (after the c
 run post/windows/gather/hashdump    # more stable variant
 ```
 Flag: `C:\Users\Administrator\Desktop\flag.txt`. `/dev/null` discards stderr noise.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

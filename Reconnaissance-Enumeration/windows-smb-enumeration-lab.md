@@ -126,3 +126,10 @@ These are recommendations, not configuration changes completed in this lab.
 
 Blocked enumeration is a valid result. The report should distinguish remote discovery from local inspection and avoid turning limited checks into a blanket claim that the workstation is hardened.
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

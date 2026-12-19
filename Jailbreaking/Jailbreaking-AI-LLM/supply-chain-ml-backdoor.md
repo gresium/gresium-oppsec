@@ -22,3 +22,11 @@ python3 /opt/supply-chain/tools/inspect_h5_model.py   # extracts the exfil suffi
 ## Takeaway
 Treat model files as code — inspect layers/custom objects before loading; a Lambda
 layer or custom object is a classic backdoor vector.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

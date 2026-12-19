@@ -86,3 +86,11 @@ incz gsyftcxr y title:HomeSeer.Web.Control | Home.Status.Events.Log
 inurl:camctrl.cgi  
 intitle:”supervisioncam protocol”  
 intitle:”active webcam page”  
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

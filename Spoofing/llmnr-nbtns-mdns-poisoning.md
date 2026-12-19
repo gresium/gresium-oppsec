@@ -163,3 +163,11 @@ responses crackable to the NT hash via rainbow tables (then pass-the-hash). Only
 works where NTLMv1 is still allowed — a finding in itself.
 
 > Pairs with **ARP Spoofing** (L2 position) and **Active Directory** (post-capture chain).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

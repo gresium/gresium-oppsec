@@ -308,3 +308,11 @@ If you Ctrl-C a long-running hydra attack, it leaves a `hydra.restore` file behi
 - **Always validate your condition string first**: try your form command once with a password you *know* is correct, confirm hydra reports it as a success, before letting it run against the whole wordlist. Otherwise you might burn hours on a `F=`/`S=` string that was wrong from the start.
 - **Watch for false positives/negatives from rate-limiting**: if a web app starts throwing up a CAPTCHA, a WAF block page, or an account lockout message after too many attempts, that text can accidentally match (or stop matching) your `F=`/`S=` condition — making every subsequent attempt look like a false "success" or false "failure." If results look too good (or too bad) to be true, check the raw response with `-d`.
 - **Scope:** only ever run this against systems you own, or that you have explicit written authorization to test (your own lab VMs, DVWA, Metasploitable, HTB/THM boxes). Running this against anything else is illegal in essentially every jurisdiction.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

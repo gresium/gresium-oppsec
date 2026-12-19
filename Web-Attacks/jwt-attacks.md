@@ -43,3 +43,11 @@ one stayed finicky; try each representation as the HMAC key.
 - Base64 **URL-safe** vs standard matters; strip `=` padding.
 - Terminal line-wrapping corrupts long tokens in shell vars → build/send in Python
   or write to `/tmp/exploit.py` via heredoc to avoid shell escaping.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

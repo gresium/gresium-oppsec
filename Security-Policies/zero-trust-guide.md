@@ -884,3 +884,11 @@ Tick what is true today. Each unticked box is a roadmap item.
 - [MITRE ATT&CK guide](./mitre-attack.md)
 
 *Code in section 14 was tested with OPA 1.22.0 on 4 November 2026.*
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

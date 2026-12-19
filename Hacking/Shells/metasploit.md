@@ -164,3 +164,11 @@ db_import scan.xml ; hosts ; services ; vulns
 resource autopwn.rc                      # scripted multi-step engagements
 # msfrpcd + pymetasploit3 for scripting Metasploit from Python
 ```
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

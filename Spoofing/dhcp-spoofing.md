@@ -127,3 +127,11 @@ ipv6 nd raguard policy HOST      # + apply on access ports for RA Guard
 > Pairs with **DNS Spoofing** (redirect once you're their resolver), **LLMNR/
 > NBT-NS/mDNS Poisoning** (relay the captured auth), and **MAC Flooding & Layer-2
 > Attacks** (starvation to clear the real pool).
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

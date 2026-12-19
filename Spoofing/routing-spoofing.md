@@ -89,3 +89,11 @@ Monitor          BGPStream / RIPE RIS / Cloudflare Radar for hijacks of your pre
 
 > LAN MITM primitives that don't touch routing → **ARP Spoofing** / **DHCP
 > Spoofing**. Source-address forgery → **IP Spoofing**.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

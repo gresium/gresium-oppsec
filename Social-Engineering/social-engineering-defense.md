@@ -526,3 +526,11 @@ Print and keep at every desk and in every family member's wallet.
 > 8. Secrecy or pressure = **red flag**. Resistance to checking = **scam**.
 > 9. No exceptions — not for VIPs, not for the boss.
 > 10. Clicked something? **Report immediately — no blame.**
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>
