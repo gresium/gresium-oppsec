@@ -62,6 +62,7 @@ Phone directories and caller ID services can show outdated listings, crowdsource
 | Tool | Access and scope |
 |---|---|
 | [DuckDuckGo broker opt-out guides](https://duckduckgo.com/duckduckgo-help-pages/resources/opt-out-guides) | Free catalog of broker descriptions and removal instructions. Especially useful for US people-search sites. |
+| [f*ck Data Brokers](https://databrokers.dev/) | Free, MIT-licensed local Python tool that prepares and optionally sends public-registry requests through your own mailbox. It does not search broker sites or prove deletion; review recipients and personal fields and verify the outcome. An optional paid managed service is separate. |
 | [Optery](https://www.optery.com/pricing/) | Exposure reporting and paid removal plans. Personal coverage includes the US, Canada excluding Quebec, Australia, New Zealand and South Africa. [Country availability](https://help.optery.com/en/article/does-optery-work-in-other-countries-than-the-united-states-eg-canada-uk-australia-netherlands-1fr62gn/) |
 | [Incogni Exposure Scanner](https://incogni.com/am-i-exposed) | Initial scanner with a separate paid removal product. Verify the scanner’s scope and the subscription’s country coverage separately. [Supported countries](https://support.incogni.com/hc/en-us/articles/5285682832402-In-which-countries-is-Incogni-available) |
 | [DeleteMe international plans](https://help.joindeleteme.com/hc/en-us/articles/26605119690899-Does-Deleteme-have-International-Plans-outside-of-the-US) | Paid broker removal with country-specific plans and coverage. |
