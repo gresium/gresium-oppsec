@@ -480,6 +480,7 @@ Password manager + passkeys/FIDO2 for every account (see **system-hardening.md**
 |---|---|---|
 | GDPR **Art. 15** (access) & **Art. 17** (erasure) requests | Free | EU/EEA residents; similar rights in Switzerland (revDSG), UK GDPR, California (CCPA/CPRA), Brazil (LGPD), and others |
 | [datarequests.org](https://www.datarequests.org) | Free | Generates GDPR access/erasure request letters |
+| [f*ck Data Brokers](https://databrokers.dev/) | Free / optional paid | MIT-licensed local Python workflow; prepares and optionally sends registry-based requests through your own mailbox. It does not search broker sites or prove deletion, so review recipients and personal fields and verify outcomes. |
 | [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) | Free | Step-by-step opt-outs (mainly US brokers) |
 | [JustDeleteMe](https://justdeleteme.xyz) | Free | How hard it is to delete accounts on hundreds of sites |
 | [Google "Results about you"](https://myactivity.google.com/results-about-you) | Free | Request removal of results with your contact info (availability varies by country) |
