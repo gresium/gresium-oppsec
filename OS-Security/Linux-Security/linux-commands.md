@@ -304,6 +304,6 @@ Save work before running these commands.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

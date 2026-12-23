@@ -95,6 +95,6 @@ Monitor          alert on large time steps, Kerberos SKEW errors, sudden cert-ex
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

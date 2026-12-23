@@ -200,6 +200,6 @@ cat subs.txt | httpx -silent -json | jq -r '[.url,.status_code,.tech] | @tsv' | 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

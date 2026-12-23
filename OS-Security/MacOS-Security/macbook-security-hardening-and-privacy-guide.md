@@ -674,6 +674,6 @@ A MacBook used for pentesting should pass a **workstation acceptance test**, not
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

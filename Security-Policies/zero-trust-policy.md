@@ -473,6 +473,6 @@ Fill in the current stage from the annual assessment (GV-02) and set targets wit
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

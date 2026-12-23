@@ -1357,6 +1357,6 @@ Learn capture, HTTP, scope and Repeater first. Then practise access control, ses
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

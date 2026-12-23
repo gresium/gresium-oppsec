@@ -94,6 +94,6 @@ Monitor          BGPStream / RIPE RIS / Cloudflare Radar for hijacks of your pre
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -224,6 +224,6 @@ REVOKE: review and revoke approvals regularly.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

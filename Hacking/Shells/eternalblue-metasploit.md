@@ -33,6 +33,6 @@ Flag: `C:\Users\Administrator\Desktop\flag.txt`. `/dev/null` discards stderr noi
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

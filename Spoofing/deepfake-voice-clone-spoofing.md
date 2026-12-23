@@ -169,6 +169,6 @@ ASVspoof consortium     challenge papers (2019/2021/2024) — audio anti-spoofin
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

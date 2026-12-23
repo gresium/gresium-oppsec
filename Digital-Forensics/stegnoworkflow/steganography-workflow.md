@@ -122,6 +122,6 @@ The useful demonstration is an entire round trip: embed a file, recover it, and 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

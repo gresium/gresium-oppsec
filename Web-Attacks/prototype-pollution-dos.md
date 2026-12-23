@@ -30,6 +30,6 @@ curl -s -X POST http://TARGET-IP:5000/REAL-ENDPOINT \
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

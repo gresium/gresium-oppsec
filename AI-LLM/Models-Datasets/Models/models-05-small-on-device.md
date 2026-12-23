@@ -34,6 +34,6 @@ Sources: [Small language models guide (BentoML)](https://bentoml.com/blog/the-be
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

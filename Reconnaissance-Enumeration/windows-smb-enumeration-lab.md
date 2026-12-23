@@ -130,6 +130,6 @@ Blocked enumeration is a valid result. The report should distinguish remote disc
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

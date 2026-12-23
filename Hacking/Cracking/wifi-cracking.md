@@ -229,6 +229,6 @@ sudo airodump-ng -c 1,6,11 wlan0mon           # lock to common channels (don't m
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

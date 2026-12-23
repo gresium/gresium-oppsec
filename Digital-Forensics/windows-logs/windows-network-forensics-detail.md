@@ -725,6 +725,6 @@ wevtutil qe Security /q:"*[System[EventID=4624 and TimeCreated[@SystemTime>='202
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

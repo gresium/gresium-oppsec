@@ -169,6 +169,6 @@ resource autopwn.rc                      # scripted multi-step engagements
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

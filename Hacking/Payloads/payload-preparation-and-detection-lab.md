@@ -161,6 +161,6 @@ The project provided practice with preparation and detection tools. Its supporte
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

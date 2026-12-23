@@ -215,6 +215,6 @@ MATCH (u:User {owned:true})-[:AdminTo]->(c:Computer) RETURN u.name,c.name
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

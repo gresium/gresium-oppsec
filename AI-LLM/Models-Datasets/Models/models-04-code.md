@@ -35,6 +35,6 @@ Sources: [Best open-weight LLMs for coding 2026 (Hashnode)](https://hashnode.com
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

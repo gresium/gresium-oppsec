@@ -602,6 +602,6 @@ ATT&CK turns "we got hacked" into a precise list of behaviors, each with an ID, 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

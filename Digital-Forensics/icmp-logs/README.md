@@ -13,6 +13,6 @@ For host-side events and UTC timelines, see [Windows event log forensics](../win
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

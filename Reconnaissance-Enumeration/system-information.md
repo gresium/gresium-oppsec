@@ -236,6 +236,6 @@ uname -a && cat /etc/os-release && id && ip -br a && sudo -l 2>/dev/null
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

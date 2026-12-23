@@ -36,6 +36,6 @@ name->"%27)) LIMIT 10#     (URL-encode for a reverse proxy)
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

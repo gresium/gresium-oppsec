@@ -395,6 +395,6 @@ Joe Gray (author); Ken Pyle (technical reviewer); Robert Cialdini; Troy Hunt (HI
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

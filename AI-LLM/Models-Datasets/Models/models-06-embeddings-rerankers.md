@@ -40,6 +40,6 @@ Sources: [Best embedding models for RAG 2026 (Techsy)](https://techsy.io/en/blog
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

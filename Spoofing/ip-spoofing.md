@@ -152,6 +152,6 @@ session), which is really an ARP/MITM capability — see **ARP Spoofing**.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

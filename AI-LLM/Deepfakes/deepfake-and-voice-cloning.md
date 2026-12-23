@@ -192,6 +192,6 @@ No generator here is claimed to defeat every liveness system, detector or human 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

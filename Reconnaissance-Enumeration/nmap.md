@@ -232,6 +232,6 @@ unicornscan 192.168.1.10                        # asynchronous scanner
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

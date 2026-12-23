@@ -593,6 +593,6 @@ Sources for dated facts: NIST finalized FIPS 203/204/205 in August 2024 and sele
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -30,6 +30,6 @@ profile.php?img=..(traversal)../var/log/mail.log&cmd=ls /var/www/html
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

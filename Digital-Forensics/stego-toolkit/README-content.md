@@ -100,6 +100,6 @@ AI & Cybersecurity Engineer
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

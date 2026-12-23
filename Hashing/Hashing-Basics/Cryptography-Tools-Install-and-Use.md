@@ -512,6 +512,6 @@ Keep an eye on the future: RSA and elliptic curves (incl. Ed25519/X25519) are sa
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

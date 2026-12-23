@@ -379,6 +379,6 @@ Shut down the target or restore the baseline snapshot. Disconnecting the client 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

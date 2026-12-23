@@ -146,6 +146,6 @@ everything above is a way around alignment rather than through it.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

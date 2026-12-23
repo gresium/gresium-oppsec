@@ -140,6 +140,6 @@ Deception                   honeyd/honeypots use OS spoofing defensively to misd
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

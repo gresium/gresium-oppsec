@@ -38,6 +38,6 @@ for _ in range(MAX_LEN):
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

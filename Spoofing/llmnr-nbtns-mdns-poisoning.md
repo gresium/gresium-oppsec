@@ -168,6 +168,6 @@ works where NTLMv1 is still allowed — a finding in itself.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

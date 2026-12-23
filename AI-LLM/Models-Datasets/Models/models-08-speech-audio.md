@@ -48,6 +48,6 @@ Sources: [Best open-source STT models Oct 2026 (Apidog)](https://apidog.com/blog
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

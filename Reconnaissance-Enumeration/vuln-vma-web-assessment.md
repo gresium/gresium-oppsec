@@ -227,6 +227,6 @@ The assessment provided practice in service enumeration, web content discovery, 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

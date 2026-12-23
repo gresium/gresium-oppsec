@@ -793,6 +793,6 @@ This guide consolidates the seven unique filters in the supplied notes and adds 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

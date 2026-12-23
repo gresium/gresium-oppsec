@@ -231,6 +231,6 @@ Recognising these lines stops most scams early.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

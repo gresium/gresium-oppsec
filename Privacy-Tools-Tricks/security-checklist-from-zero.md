@@ -189,6 +189,6 @@ Your email account and phone number are the master keys to everything else — s
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

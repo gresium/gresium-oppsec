@@ -313,6 +313,6 @@ If you Ctrl-C a long-running hydra attack, it leaves a `hydra.restore` file behi
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

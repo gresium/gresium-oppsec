@@ -38,6 +38,6 @@ for otp in range(0, 10000):
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

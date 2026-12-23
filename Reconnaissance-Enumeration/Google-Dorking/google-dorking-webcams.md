@@ -91,6 +91,6 @@ intitle:”active webcam page”
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

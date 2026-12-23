@@ -619,6 +619,6 @@ Legitimate uses: journalism, activism, research, separating work and private lif
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

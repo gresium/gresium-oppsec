@@ -889,6 +889,6 @@ Tick what is true today. Each unticked box is a roadmap item.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

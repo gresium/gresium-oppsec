@@ -175,6 +175,6 @@ cat /etc/shadow                                # crack with john (unshadow) / ha
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

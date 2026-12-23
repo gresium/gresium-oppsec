@@ -547,6 +547,6 @@ Store baselines in Git, review changes via pull requests, and run compliance sca
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

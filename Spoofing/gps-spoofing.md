@@ -154,6 +154,6 @@ A useful location finding identifies which signal was manipulated, what the appl
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

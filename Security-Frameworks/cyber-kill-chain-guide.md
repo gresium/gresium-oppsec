@@ -488,6 +488,6 @@ Cyber Kill Chain is a Lockheed Martin framework. This guide is an independent ed
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

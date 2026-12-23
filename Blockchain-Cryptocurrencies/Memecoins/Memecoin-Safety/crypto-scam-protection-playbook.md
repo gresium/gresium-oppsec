@@ -389,6 +389,6 @@ HIT? Revoke + move funds now -> document -> report -> ignore "recovery" offers.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

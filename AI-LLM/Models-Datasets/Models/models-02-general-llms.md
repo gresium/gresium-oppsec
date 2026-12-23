@@ -48,6 +48,6 @@ Sources: [Best open-source LLMs Nov 2026 (geotoolbox)](https://geotoolbox.ai/blo
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

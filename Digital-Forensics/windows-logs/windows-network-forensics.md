@@ -185,6 +185,6 @@ start C:\ProgramData\Microsoft\Windows\WlanReport\wlan-report-latest.html
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

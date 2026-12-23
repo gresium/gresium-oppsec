@@ -48,6 +48,6 @@ one stayed finicky; try each representation as the HMAC key.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

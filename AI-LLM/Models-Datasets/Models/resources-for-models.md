@@ -26,6 +26,6 @@ Where to get open models for ML and LLM building, and which ones are worth using
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

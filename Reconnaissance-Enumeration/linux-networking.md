@@ -271,6 +271,6 @@ tshark -r cap.pcap -q -z follow,tcp,ascii,0
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -194,6 +194,6 @@ grep -EiI 'password|secret|api[_-]?key|BEGIN RSA' dumped_pages.txt
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -69,6 +69,6 @@ Sources: [LLM leaderboards compared (Tech Insider)](https://tech-insider.org/llm
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

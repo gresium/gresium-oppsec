@@ -531,6 +531,6 @@ Print and keep at every desk and in every family member's wallet.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

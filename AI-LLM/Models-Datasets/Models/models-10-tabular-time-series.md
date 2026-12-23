@@ -39,6 +39,6 @@ Sources: [Time series foundation models compared, Oct 2026 (Pasquale Pillitteri)
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

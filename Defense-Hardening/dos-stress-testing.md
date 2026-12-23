@@ -277,6 +277,6 @@ watch -n1 'cat /proc/sys/net/netfilter/nf_conntrack_count; ss -s | head -1'
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

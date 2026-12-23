@@ -156,6 +156,6 @@ Reading, testing, and cloning cards you own, or systems you have explicit writte
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

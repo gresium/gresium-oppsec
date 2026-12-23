@@ -165,6 +165,6 @@ This project combines prevention, evidence collection, and visibility. Its main 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

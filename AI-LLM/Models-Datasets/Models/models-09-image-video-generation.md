@@ -42,6 +42,6 @@ Sources: [Open-source image model license matrix, Aug 2026 (InVideo)](https://in
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

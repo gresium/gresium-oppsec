@@ -1929,6 +1929,6 @@ Resolve root causes and test a reversible fix; record changes. Security controls
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

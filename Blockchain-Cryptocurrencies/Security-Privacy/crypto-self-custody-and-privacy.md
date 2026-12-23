@@ -1218,6 +1218,6 @@ Section 9 explains why this isn't for real funds. If you want to learn with it:
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

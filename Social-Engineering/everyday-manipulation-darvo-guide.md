@@ -399,6 +399,6 @@ Most people use some of these tactics sometimes — especially under stress or b
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

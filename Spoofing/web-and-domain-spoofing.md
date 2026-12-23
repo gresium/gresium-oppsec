@@ -199,6 +199,6 @@ curl -s https://target/forgot -H 'X-Forwarded-Host: evil.tld' -d email=v@corp   
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

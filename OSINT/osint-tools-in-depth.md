@@ -546,6 +546,6 @@ See **blockchain-analysis-tools.md** (explorers, Arkham, Breadcrumbs, MetaSleuth
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

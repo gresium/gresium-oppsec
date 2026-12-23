@@ -46,6 +46,6 @@ Sources: [Best open-source computer vision models (Roboflow)](https://blog.robof
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

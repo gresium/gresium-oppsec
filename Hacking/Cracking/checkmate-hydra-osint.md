@@ -28,6 +28,6 @@ Pattern `CapitalKeyword + Year + !` (e.g. `Excellence2024!`), hydra straight at 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

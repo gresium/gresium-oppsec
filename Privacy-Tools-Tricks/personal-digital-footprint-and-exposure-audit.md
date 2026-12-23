@@ -173,6 +173,6 @@ Use a redacted identifier or nickname in the log. Keep private screenshots and a
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

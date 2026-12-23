@@ -61,6 +61,6 @@ Orgs          SIP trunk ACLs; validate P-Asserted-Identity; never authenticate a
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

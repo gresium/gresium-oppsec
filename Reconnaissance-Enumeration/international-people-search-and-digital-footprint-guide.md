@@ -296,6 +296,6 @@ For recent news, search local publishers and official press pages for the name p
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

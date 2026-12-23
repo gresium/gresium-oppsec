@@ -218,6 +218,6 @@ on-path cousin of **IP Spoofing**.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

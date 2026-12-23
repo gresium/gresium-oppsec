@@ -25,6 +25,6 @@ filter still eating the payload, or wrong field. The real breakthrough came from
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -807,6 +807,6 @@ Sources for dated events: [NIST — SHA-1 retirement (Dec 2022)](https://www.nis
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

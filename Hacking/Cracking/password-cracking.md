@@ -166,6 +166,6 @@ hashcat ... -S --session job1             # restore: hashcat --restore --session
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

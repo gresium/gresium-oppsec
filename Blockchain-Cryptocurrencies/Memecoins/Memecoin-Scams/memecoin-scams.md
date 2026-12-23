@@ -354,6 +354,6 @@ Only use money you can lose completely.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

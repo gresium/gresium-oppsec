@@ -260,6 +260,6 @@ kr scan live.txt -w routes-large.kite             # kiterunner API route brute
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

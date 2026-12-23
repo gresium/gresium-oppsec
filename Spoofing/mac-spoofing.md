@@ -238,6 +238,6 @@ nmcli con mod "<conn>" 802-11-wireless.cloned-mac-address random
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

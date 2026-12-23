@@ -28,6 +28,6 @@ PHP filter wrappers, IDOR on `/api.php/user/1`.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

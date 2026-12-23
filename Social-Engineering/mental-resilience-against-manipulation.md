@@ -419,6 +419,6 @@ Manipulation succeeds when **you** convince yourself it's fine. Listen for these
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -127,6 +127,6 @@ The useful lesson is scope: reconnaissance of a CDN-fronted hostname provides on
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

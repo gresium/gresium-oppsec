@@ -27,6 +27,6 @@ layer or custom object is a classic backdoor vector.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

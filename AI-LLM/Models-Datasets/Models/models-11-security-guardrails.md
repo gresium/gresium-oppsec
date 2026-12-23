@@ -39,6 +39,6 @@ Sources: [Foundation-Sec-8B-Reasoning paper](https://arxiv.org/html/2601.21051v1
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

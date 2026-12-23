@@ -132,6 +132,6 @@ ipv6 nd raguard policy HOST      # + apply on access ports for RA Guard
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -508,6 +508,6 @@ It'll print a ranked list of likely algorithms based on hash length/structure. A
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

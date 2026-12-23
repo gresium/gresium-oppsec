@@ -315,6 +315,6 @@ and `dalfox --waf-evasion` / custom tampers. Confirm which WAF first (`wafw00f`)
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

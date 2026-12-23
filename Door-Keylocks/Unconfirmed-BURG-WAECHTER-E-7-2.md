@@ -60,6 +60,6 @@ This assessment covered one installation. The evidence does not establish whethe
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -1875,6 +1875,6 @@ wevtutil sl System /ms:524288000
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -259,6 +259,6 @@ Rule of thumb for planning disk space: 1B tokens of English text is roughly 4 GB
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

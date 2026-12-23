@@ -238,6 +238,6 @@ sudo grep 'FW-DROP' /var/log/kern.log | awk '{print $NF}' | sort | uniq -c | sor
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

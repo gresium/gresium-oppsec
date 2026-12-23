@@ -129,6 +129,6 @@ Storm control      cap broadcast/unknown-unicast rate per port
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>
